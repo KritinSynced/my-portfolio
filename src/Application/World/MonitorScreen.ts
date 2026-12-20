@@ -189,7 +189,7 @@ export default class MonitorScreen extends EventEmitter {
             window.location.hostname === '127.0.0.1';
         iframe.src = isLocal
             ? 'http://localhost:3000/'
-            : 'https://os.henryheffernan.com/';
+            : 'https://panda-verse-os.vercel.app/';
         /**
          * Use dev server is query params are present
          *
