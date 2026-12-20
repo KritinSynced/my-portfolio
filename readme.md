@@ -1,29 +1,45 @@
-# henryheffernan.com
+# Kritin Panda — 3D Portfolio
 
-This is one of two repositories created for my portfolio website <a href="https://henryheffernan.com/"><samp>henryheffernan.com</samp></a>. If you are looking for the 2D OS repository you can find it <a href="https://github.com/henryjeff/portfolio-inner-site"><samp>here</samp></a>! Thanks for taking the time to check this out. If you have any questions of comments, feel free to shoot me an email at <samp><a href="mailto:henryheffernan@gmail.com">henryheffernan@gmail.com</a></samp> or you can DM me on twitter <a href="https://twitter.com/henryheffernan"><samp>@henryheffernan</samp></a>.
+An interactive 3D desktop showcase built with **Three.js**, **TypeScript**, and **React**, featuring a retro CRT computer running **[PandaVerseOS](https://panda-verse-os.vercel.app/)**.
 
-<br>
+## Live Links
 
-To setup a dev environment:
+- **3D Portfolio:** [my-portfolio-nu-ruby-59.vercel.app](https://my-portfolio-nu-ruby-59.vercel.app/)
+- **PandaVerseOS (2D OS):** [panda-verse-os.vercel.app](https://panda-verse-os.vercel.app/)
+- **PandaVerseOS Repository:** [github.com/KritinSynced/PandaVerseOS](https://github.com/KritinSynced/PandaVerseOS)
+
+## Local Development
 
 ```bash
 # Clone the repository
+git clone https://github.com/KritinSynced/my-portfolio.git
+cd my-portfolio
 
-# Install dependencies 
-npm i
+# Install dependencies
+npm install
 
-# Run the local dev server
+# Run the local dev server (embeds http://localhost:3000/ for PandaVerseOS)
 npm run dev
 ```
 
-To serve a production build:
+To view the embedded OS locally, also run `npm start` inside the [PandaVerseOS](https://github.com/KritinSynced/PandaVerseOS) repository on port `3000`.
+
+## Production Build
 
 ```bash
-# Install dependencies if not already done - 'npi i'
-
-# Build for production
+# Build into public/
 npm run build
 
-# Serve the build using express
+# Serve the production build with Express
 npm start
 ```
+
+## Contact
+
+- **Email:** [kritin.panda@gmail.com](mailto:kritin.panda@gmail.com)
+- **GitHub:** [@KritinSynced](https://github.com/KritinSynced)
+- **LinkedIn:** [Kritin Panda](https://www.linkedin.com/in/kritin-panda-697774308/)
+
+---
+
+*Built and customized from the original 3D portfolio architecture by Henry Heffernan.*
