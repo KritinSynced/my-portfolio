@@ -6,18 +6,19 @@ Hey, I'm **Kritin Panda** — a Computer Science Engineering student at VIT-AP, 
 
 ## About This Portfolio
 
-Instead of a traditional webpage, this portfolio is an interactive **3D retro desktop experience** built with **Three.js**, **TypeScript**, and **React**. Zoom into the CRT monitor to explore **PandaVerseOS** — a Windows 95–inspired operating system featuring my background, tech stack, internship experience, featured projects, and a few classic mini-apps.
+Instead of a traditional webpage, this portfolio is an interactive **3D retro desktop experience** built with **Three.js**, **TypeScript**, and **React**. Zoom into the CRT monitor to explore **PandaVerseOS** — a Windows 95–inspired operating system running right inside the browser.
 
 ### Explore Live
 
 - **3D Portfolio:** [my-portfolio-nu-ruby-59.vercel.app](https://my-portfolio-nu-ruby-59.vercel.app/)
 - **PandaVerseOS (2D OS):** [panda-verse-os.vercel.app](https://panda-verse-os.vercel.app/)
 
-## Featured Projects
+## What's Inside the CRT?
 
-- **[DPS ERP Portal](https://dps-damanjodi-erp.vercel.app/)** — School ERP platform built to streamline records, operations, and reporting.
-- **[Aegis Churn AI](https://aegis-churn-ai.vercel.app/)** — Customer churn prediction and retention ROI dashboard powered by Scikit-Learn, FastAPI, and React.
-- **[Drop Space AI](https://dropspace-ai.onrender.com/)** — Secure text and file sharing web app with unique 6-character retrieval codes and automatic 24-hour cleanup.
+- **BIOS Boot Sequence** — Fires up like a classic Y2K workstation before revealing the 3D desk (complete with steaming coffee, ambient office sounds, and clicky keyboard audio).
+- **Interactive 3D Workspace** — Orbit freely with the free-cam toggle, toggle ambient audio on/off, or zoom straight into the CRT monitor to use it like a real PC.
+- **Draggable Retro OS** — Open, resize, minimize, and layer Windows 95–style windows inside **PandaVerseOS** — browse my About page, Tech Stack, Internship Experience, Projects, and Contact form.
+- **Built-In Arcade** — Take a break with classic playable apps tucked right on the desktop: **Pandordle**, **Doom**, **The Oregon Trail**, and **Scrabble**.
 
 ## Experience
 
